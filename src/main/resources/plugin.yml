@@ -1,0 +1,13 @@
+name: HeadPlugin
+version: 1.0
+main: com.example.headplugin.HeadPlugin
+api-version: 1.21
+commands:
+  head:
+    description: 手に持っているアイテムを頭に装備します
+    usage: /head
+    permission: head.use
+permissions:
+  head.use:
+    description: /head コマンドを使える権限
+    default: true
